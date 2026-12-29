@@ -4,19 +4,24 @@ import text1 from './text.js'
 
 
 const Text = () => {
-  const [shownum, setnum] = useState(0)
+  const [inputPlayer, setInputPlayer] = useState("")
+  const length = inputPlayer.length
   function showfnc(event){
-    if(event.target.value === text1[shownum]){
-      console.log("Stejne pismeno")
-    }
-    setnum(shownum + 1)
+    setInputPlayer(event.target.value)
   }
 
   return(<>
-  <input onChange={(e) => showfnc(e)}/>
+  <input onChange={(e) => showfnc(e)} className='schovany' autoFocus onBlur={(e) => e.target.focus()}/>
   <div className='block'>
-    <span className='tady'>{text1[shownum]}</span>
-    {text1.slice(shownum +1)}
+    {text1.slice(0,length).split("").map((char,i) => {
+      if(char === inputPlayer[i]){
+        return <span key={i} className='dobre'>{char}</span>
+      }else{
+        return <span key={i} className='spatne'>{char}</span>
+      }
+  })}
+    <span className='tady'>{text1[length]}</span>
+    {text1.slice(length +1)}
   </div>
   </>)
 }

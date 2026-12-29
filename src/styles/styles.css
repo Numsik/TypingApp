@@ -15,3 +15,12 @@ html{
 .tady{
     text-decoration: underline;
 }
+.dobre{
+    color: green;
+}
+.spatne{
+    color: red;
+}
+.schovany{
+    opacity: 0;
+}
