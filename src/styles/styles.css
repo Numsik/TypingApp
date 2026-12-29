@@ -1,0 +1,14 @@
+html{
+    background-color: #afafaf;
+    font-family: Menlo;
+    display: flex;
+
+}
+
+.block{
+    background-color: white;
+    border: 1px solid black;
+    font-size: 2rem;
+    max-width: 70%;
+    margin: auto;
+}
