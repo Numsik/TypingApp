@@ -1,7 +1,10 @@
 import { useState } from 'react'
 import text1 from './text.js'
 
-
+//udelat minutovy casovac 
+// nejakou basic stranku 
+// udelat nejak pocitani toho wpm 
+// a taky graf toho jak to vypada
 
 const Text = () => {
   const [inputPlayer, setInputPlayer] = useState("")
